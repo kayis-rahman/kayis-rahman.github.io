@@ -90,4 +90,4 @@ On Android, you can keep your data on your phone by turning off backup in your p
 
 ## Contact
 
-For questions about this policy, use the contact details on the [Wool support page](https://app.apricotz.workers.dev/apps/wool/support/).
+For questions about this policy, use the contact details on the [Wool support page](/wool/support/).
