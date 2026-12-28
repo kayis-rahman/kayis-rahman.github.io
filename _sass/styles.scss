@@ -636,6 +636,15 @@ html[data-theme="dark"] article a {
   color: var(--color-link-accent) !important;
 }
 
+// Text links on `page` layout pages sit outside .post-content and article.
+// :where() keeps specificity low so buttons and list styles still win.
+html[data-theme="dark"] :where(.page-content-shell) a {
+  color: var(--color-link-accent);
+
+  &:hover,
+  &:focus { color: var(--color-primary); }
+}
+
 html[data-theme="dark"] blockquote {
   border-left-color: var(--color-border-medium) !important;
   color: var(--color-text-ghost) !important;
