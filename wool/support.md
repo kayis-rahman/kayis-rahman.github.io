@@ -39,4 +39,4 @@ Check microphone and speech recognition permissions (voice capture) or calendar 
 
 ## Privacy
 
-Read the [Wool Privacy Policy](/wool/privacy/).
+Read the [Wool Privacy Policy](https://app.apricotz.workers.dev/apps/wool/privacy/).

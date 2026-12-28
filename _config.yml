@@ -59,6 +59,11 @@ plugins:
   - jekyll-feed
   - jekyll-remote-theme
   - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Skip the redirects.json index the redirect plugin writes by default.
+redirect_from:
+  json: false
 
 
 # Exclude from processing.
