@@ -645,6 +645,12 @@ html[data-theme="dark"] :where(.page-content-shell) a {
   &:focus { color: var(--color-primary); }
 }
 
+// The theme underlines paragraph links only; match it for links in lists on
+// `page` layout pages. Classed links (buttons, badges) keep their own style.
+:where(.page-content-shell li) a:not([class]) {
+  text-decoration: underline;
+}
+
 html[data-theme="dark"] blockquote {
   border-left-color: var(--color-border-medium) !important;
   color: var(--color-text-ghost) !important;
