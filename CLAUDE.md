@@ -50,7 +50,7 @@ brew install rbenv
 rbenv install 3.3.8
 ```
 
-A `pre-push` hook runs `jekyll build` before each push to catch build errors early.
+The repository ships no git hooks and runs no pull request checks, so run `bundle exec jekyll build` before pushing to catch build errors early.
 
 ## Deployment
 Pushes to `main` trigger `.github/workflows/jekyll-gh-pages.yml`, which builds with Jekyll, overlays Go-generated portfolio and writing routes, then deploys to GitHub Pages. See `go-prototype/README.md` for route ownership. No manual steps needed. Manual runs via `workflow_dispatch` on the Actions tab.
